@@ -85,6 +85,31 @@ Validation is performed to check:
 - Foreign key relationships
 - Data consistency
 
+## Power BI Business Dashboard
+
+This dashboard provides an overview of Olist e-commerce business performance using key business metrics and visualizations.
+
+### Dashboard Preview
+
+![Olist E-Commerce Business Dashboard](screenshots/business_analysis/olist_dashboard.png)
+
+### Key Performance Indicators
+- Total Product Revenue
+- Total Orders
+- Average Order Value
+- Average Review Score
+- Late Delivery Orders
+- Delivery Performance
+
+### Business Analysis
+- Revenue contribution by product category
+- On-time vs. late delivery performance
+- Annual revenue trends
+
+### Interactive Dashboard
+The Power BI report is available in the `powerbi/` folder.
+
+Download `olist_business_dashboard.pbix` and open it using Power BI Desktop.
 ## Repository Structure
 
 ```text
@@ -94,6 +119,7 @@ olist-ecommerce-data-warehouse/
 │   ├── raw/
 │   └── processed/
 │
+|
 ├── src/
 │   ├── extract.py
 │   ├── transform.py
@@ -143,3 +169,4 @@ This project demonstrates practical experience with:
 - Fact and dimension table design
 - SQL data validation
 - Git and GitHub project management
+
